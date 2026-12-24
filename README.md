@@ -1,19 +1,68 @@
 # Mortal Kombat II: Definitive Edition (SNES)
 
-Hack de Mortal Kombat II para SNES que aproxima o jogo do arcade e acrescenta conteúdo novo. **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.**
-
-*SNES Mortal Kombat II hack that brings the game closer to the arcade and adds new content. **Patch only, no ROM included.** English instructions below.*
+**Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
 Versão atual / current version: **v2.04**
 
-## Destaques
+[Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
-- Jade, Smoke e Noob Saibot jogáveis, com golpes, finalizações e endings
-- Vozes, músicas em laço, abertura e animações baseadas no arcade
-- Cenários refeitos ou ampliados: Tower, Portal, Pit II, Dead Pool, Kombat Tomb e outros
-- Modo Treino, Endurance 2x2 e opções secretas
+## Português
+
+Mortal Kombat II: Definitive Edition é uma ROM hack da versão de Super Nintendo que aproxima o jogo do arcade. Ela recupera vozes, animações, cenários e golpes que ficaram de fora do cartucho em 1994, e acrescenta personagens e modos novos.
+
+**Mais perto do arcade**
+
+A abertura, a história, as bios e os endings seguem o arcade, com as fotos e as músicas originais. As vozes dos lutadores voltaram, adaptadas ao som do SNES. Os nomes aparecem nas barras de energia, e FIGHT e FINISH HIM têm o zoom do original. Também voltaram golpes cortados, como o cuspe do Reptile no ar e o torpedo do Kung Lao.
+
+**Jade, Smoke e Noob Saibot jogáveis**
+
+Os três têm retrato, golpes, Fatalities, Friendships, Babalities e endings próprios.
+
+**Cenários restaurados**
+
+A The Tower tem monge animado, o Kombat Tomb tem dragões em movimento, a Dead Pool tem corpos pendurados e o The Portal fica azul no round 2. As músicas tocam em loop, como no arcade.
+
+**Novos modos**
+
+- Treino com escolha do oponente, lista de golpes e contador de combo
+- Endurance 2x2, em que você escolhe o parceiro
+- Endurance surpresa na torre de 1 jogador, com cenário próprio
+- Secret Options, com tempo de Fatality, nível de dano, escolha de arena e Fatality com um botão
+
+**Correções**
+
+Raiden está com o nome certo, Johnny Cage com as cores certas, e as sequências de golpes têm menos lentidão.
 
 Lista completa em [CHANGELOG.md](CHANGELOG.md).
+
+## English
+
+Mortal Kombat II: Definitive Edition is a Super Nintendo ROM hack that brings the game closer to the arcade. It restores voices, animations, stages and moves left out of the 1994 cartridge, and adds new characters and modes.
+
+**Closer to the arcade**
+
+The intro, story, bios and endings follow the arcade, with the original photos and music. The fighters' voices are back, adapted to the SNES sound hardware. Names appear on the life bars, and FIGHT and FINISH HIM zoom in like the original. Cut moves also return, such as Reptile's air spit and Kung Lao's torpedo.
+
+**Playable Jade, Smoke and Noob Saibot**
+
+All three have their own portraits, moves, Fatalities, Friendships, Babalities and endings.
+
+**Restored stages**
+
+The Tower has its animated monk, Kombat Tomb has moving dragons, the Dead Pool has hanging bodies, and The Portal turns blue in round 2. Music loops as it does in the arcade.
+
+**New modes**
+
+- Practice, with opponent select, move list and combo counter
+- 2x2 Endurance, where you pick your partner
+- Surprise Endurance in the 1P ladder, with its own stage
+- Secret Options, including Fatality time, damage level, arena select and one-button Fatalities
+
+**Fixes**
+
+Raiden's name is spelled correctly, Johnny Cage has the right colors, and there is less slowdown during hit sequences.
+
+Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 
 ## Como aplicar
 
