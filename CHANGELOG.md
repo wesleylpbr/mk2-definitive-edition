@@ -1,6 +1,9 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.04, CRC32 `18B092BC`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.05, CRC32 `B98FA295`.
+
+## Novidades da v2.05
+- Endurance 2x2 com dois jogadores: o parceiro do Player 2 não aparece mais todo preto na intro do round 1.
 
 ## Correções e desempenho
 - Rayden foi corrigido para Raiden.

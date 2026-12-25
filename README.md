@@ -2,7 +2,7 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.04**
+Versão atual / current version: **v2.05**
 
 [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
@@ -67,21 +67,21 @@ Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.04.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.05.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.04.bps`.
+2. Download `MK2_Definitive_Edition_v2.05.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.04 |
+| | Original | v2.05 |
 |---|---|---|
-| CRC32 | `70BB5513` | `18B092BC` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `ab02d05ef1cf3df4ece2efc3ba7a4fd475897b85` |
+| CRC32 | `70BB5513` | `B98FA295` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `65b43f8dfcd98e4e9c3027c5d256d407977b98e3` |
 
 ## Compatibilidade / Compatibility
 
