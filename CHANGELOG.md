@@ -63,7 +63,7 @@ Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.04, CRC32 `18B
 ## Cenários
 - **The Tower:** monge animado, estátuas de terracota da versão beta e nuvens do arcade.
 - **The Portal:** monges grandes, colunas e casinhas. No round 2 o Portal fica azul como no Genesis.
-- **Kombat Tomb:** dragões animados como no arcade.
+- **Kombat Tomb:** agora tem 2 dragões animados, como no arcade (no SNES original só havia 1).
 - **The Pit II:**
   - Nuvens em movimento.
   - Silhueta na lua (easter egg do MK1).

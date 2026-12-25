@@ -20,7 +20,7 @@ Os três têm retrato, golpes, Fatalities, Friendships, Babalities e endings pr�
 
 **Cenários restaurados**
 
-A The Tower tem monge animado e as estátuas de terracota da versão beta, o Kombat Tomb tem dragões em movimento, a Dead Pool tem corpos pendurados e o The Portal fica azul no round 2. As músicas tocam em loop, como no arcade.
+A The Tower tem monge animado e as estátuas de terracota da versão beta, o Kombat Tomb tem os 2 dragões animados do arcade (no SNES original só havia 1), a Dead Pool tem corpos pendurados e o The Portal fica azul no round 2. As músicas tocam em loop, como no arcade.
 
 **Novos modos**
 
@@ -49,7 +49,7 @@ All three have their own portraits, moves, Fatalities, Friendships, Babalities a
 
 **Restored stages**
 
-The Tower has its animated monk and the terracotta statues from the beta version, Kombat Tomb has moving dragons, the Dead Pool has hanging bodies, and The Portal turns blue in round 2. Music loops as it does in the arcade.
+The Tower has its animated monk and the terracotta statues from the beta version, Kombat Tomb has both animated dragons from the arcade (the original SNES version had only one), the Dead Pool has hanging bodies, and The Portal turns blue in round 2. Music loops as it does in the arcade.
 
 **New modes**
 
