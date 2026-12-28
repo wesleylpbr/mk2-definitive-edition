@@ -213,9 +213,9 @@ Everything that changed since v2.05:
 
 ## Compatibilidade / Compatibility
 
-Testado no Mesen 2. A ROM final tem 8 MB (ExHiROM). Ainda não testado em hardware real.
+Testado no Mesen 2. A ROM final tem 8 MB (ExHiROM). Em console real, houve relato de travamento depois de algumas lutas e de corte na música da demo, numa versão anterior à v2.10. Isso ainda está sendo investigado.
 
-*Tested on Mesen 2. The patched ROM is 8 MB (ExHiROM). Not yet tested on real hardware.*
+*Tested on Mesen 2. The patched ROM is 8 MB (ExHiROM). On real hardware, there was a report of the game freezing after a few matches and of the demo music cutting out, on a version before v2.10. This is still being investigated.*
 
 ## Créditos / Credits
 
