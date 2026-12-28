@@ -2,9 +2,9 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.05**
+Versão atual / current version: **v2.10**
 
-[Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
+[Novidades da v2.10](#novidades-da-v210) | [What's new in v2.10](#whats-new-in-v210) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
 ## Português
 
@@ -35,6 +35,70 @@ Raiden está com o nome certo, Johnny Cage com as cores certas, e as sequências
 
 Lista completa em [CHANGELOG.md](CHANGELOG.md).
 
+### Novidades da v2.10
+
+Tudo o que mudou desde a v2.05:
+
+**MODO 2x2**
+
+- A torre 2x2 agora tem uma luta Endurance: a sua dupla enfrenta 4 lutadores.
+- Novo Dark Raiden: quando o Raiden é parceiro do Shang Tsung na torre 2x2, ele usa roupa vermelha e solta raios vermelhos.
+- Quem fica sem energia não pode mais ser agarrado. Isso causava um defeito visual e bagunçava as cores.
+- Corrigida uma tela preta que podia travar o jogo na dica dos personagens secretos.
+
+**FINISH HIM**
+
+- O teleporte do Noob Saibot agora conta como golpe e derruba o oponente.
+- As tesouras do Smoke e do Scorpion agora também encerram a luta.
+- Os arremessos agora também encerram a luta.
+- A voz "Finish Him / Finish Her" agora toca inteira antes da música.
+
+**JADE**
+
+- O bumerangue agora também acerta na volta e joga o oponente na direção dela.
+- Ela não consegue mais arremessar sob o efeito da nuvem do Noob.
+- A Jade controlada pela CPU agora usa os próprios golpes: bumerangue, Shadow Kick e escudo.
+- Removido o "Kiss of Death", que é da Kitana.
+- Corrigida a cor do bumerangue na seleção de personagens, que às vezes não ficava roxo.
+
+**NOOB SAIBOT**
+
+- Removidos os golpes e Fatalities copiados do Sub-Zero: gelo, gelo no chão, slide e bomba de gelo.
+- O Noob controlado pela CPU não usa mais a lança do Scorpion. Agora ele solta a própria nuvem.
+- Corrigidas as cores do retrato dele na seleção de personagens.
+
+**SMOKE**
+
+- Removido o Fatality "Toasty", que é do Scorpion.
+- A tesoura agora aparece na Move List.
+
+**CENÁRIOS**
+
+- Dead Pool: as correntes dos corpos agora vão até o topo da tela durante os pulos.
+- Goro's Lair: música sem a primeira nota cortada, sem engasgos e com o volume igual ao dos outros cenários.
+- The Portal: corrigidas as cores do cenário na pausa do treino.
+- The Armory: corrigido o suporte de armas na cena da intro.
+- Pit II: o fundo não trava mais na troca dos personagens na tela do elenco.
+
+**SHAO KAHN, INTRO E FINAIS**
+
+- O elogio do Shao Kahn não é mais cortado pelo som do Shadow Kick da Jade.
+- O último golpe no Shao Kahn agora sempre toca o som de reação correto.
+- Depois do "no, no, no", o final começa mais rápido.
+- A música da apresentação do elenco não para mais entre os lutadores.
+- Na intro secreta, a última fala do Shao Kahn agora toca inteira.
+
+**SONS DO LIU KANG E DO JOHNNY CAGE**
+
+- O Liu Kang agora tem a voz correta quando leva rasteira.
+- O Liu Kang agora tem o grito correto quando leva o Nutcracker do Johnny Cage.
+- O grito do Nutcracker agora também toca quando o golpe vence o round.
+
+**TREINO E MOVE LIST**
+
+- Move List do Smoke e do Noob Saibot atualizada.
+- Corrigidas as barras de energia vazias que apareciam no round seguinte com o HUD escondido.
+
 ## English
 
 Mortal Kombat II: Definitive Edition is a Super Nintendo ROM hack that brings the game closer to the arcade. It restores voices, animations, stages and moves left out of the 1994 cartridge, and adds new characters and modes.
@@ -64,24 +128,88 @@ Raiden's name is spelled correctly, Johnny Cage has the right colors, and there 
 
 Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 
+### What's new in v2.10
+
+Everything that changed since v2.05:
+
+**2x2 MODE**
+
+- The 2x2 tower now has an Endurance match: your team takes on 4 fighters.
+- New Dark Raiden: when Raiden is Shang Tsung's partner in the 2x2 tower, he wears a red outfit and shoots red lightning.
+- A fighter with no health left can no longer be thrown. This used to cause a visual glitch and scramble the colors.
+- Fixed a black screen that could freeze the game on the secret character hint.
+
+**FINISH HIM**
+
+- Noob Saibot's teleport now counts as a hit and knocks the opponent down.
+- Smoke's and Scorpion's leg takedowns now end the match too.
+- Throws now end the match too.
+- The "Finish Him / Finish Her" voice now plays in full before the music starts.
+
+**JADE**
+
+- Her boomerang now also hits on the way back, knocking the opponent toward her.
+- She can no longer throw while under the effect of Noob's cloud.
+- CPU-controlled Jade now uses her own moves: boomerang, Shadow Kick and shield.
+- Removed the "Kiss of Death", which belongs to Kitana.
+- Fixed the boomerang color on the character select screen, which sometimes wasn't purple.
+
+**NOOB SAIBOT**
+
+- Removed the moves and Fatalities copied from Sub-Zero: freeze, ground ice, slide and ice bomb.
+- CPU-controlled Noob no longer uses Scorpion's spear. He now throws his own cloud.
+- Fixed his portrait colors on the character select screen.
+
+**SMOKE**
+
+- Removed the "Toasty" Fatality, which belongs to Scorpion.
+- His Scissor Takedown is now in the Move List.
+
+**STAGES**
+
+- Dead Pool: the chains holding the bodies now reach the top of the screen during jumps.
+- Goro's Lair: the music no longer has a cut-off first note or stutters, and its volume now matches the other stages.
+- The Portal: fixed the stage colors on the practice pause screen.
+- The Armory: fixed the weapon rack in the intro scene.
+- Pit II: the background no longer freezes when the characters change on the cast screen.
+
+**SHAO KAHN, INTRO AND ENDINGS**
+
+- Shao Kahn's praise is no longer cut off by the sound of Jade's Shadow Kick.
+- The final hit on Shao Kahn now always plays the correct reaction sound.
+- After "no, no, no", the ending starts sooner.
+- The music in the cast presentation no longer stops between fighters.
+- In the secret intro, Shao Kahn's last voice line now plays in full.
+
+**LIU KANG AND JOHNNY CAGE SOUNDS**
+
+- Liu Kang now has the correct voice when he gets swept.
+- Liu Kang now has the correct scream when hit by Johnny Cage's Nutcracker.
+- The Nutcracker scream now also plays when the move wins the round.
+
+**PRACTICE AND MOVE LIST**
+
+- Updated the Move List for Smoke and Noob Saibot.
+- Fixed the empty life bars that appeared in the next round with the HUD hidden.
+
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.05.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.10.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.05.bps`.
+2. Download `MK2_Definitive_Edition_v2.10.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.05 |
+| | Original | v2.10 |
 |---|---|---|
-| CRC32 | `70BB5513` | `B98FA295` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `65b43f8dfcd98e4e9c3027c5d256d407977b98e3` |
+| CRC32 | `70BB5513` | `4D4F2257` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `9b37cec6c686771b91abb15318a803e777c44feb` |
 
 ## Compatibilidade / Compatibility
 

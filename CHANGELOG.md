@@ -1,6 +1,68 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.05, CRC32 `B98FA295`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.10, CRC32 `4D4F2257`.
+
+## Novidades da v2.10
+
+**MODO 2x2**
+
+- A torre 2x2 agora tem uma luta Endurance: a sua dupla enfrenta 4 lutadores.
+- Novo Dark Raiden: quando o Raiden é parceiro do Shang Tsung na torre 2x2, ele usa roupa vermelha e solta raios vermelhos.
+- Quem fica sem energia não pode mais ser agarrado. Isso causava um defeito visual e bagunçava as cores.
+- Corrigida uma tela preta que podia travar o jogo na dica dos personagens secretos.
+
+**FINISH HIM**
+
+- O teleporte do Noob Saibot agora conta como golpe e derruba o oponente.
+- As tesouras do Smoke e do Scorpion agora também encerram a luta.
+- Os arremessos agora também encerram a luta.
+- A voz "Finish Him / Finish Her" agora toca inteira antes da música.
+
+**JADE**
+
+- O bumerangue agora também acerta na volta e joga o oponente na direção dela.
+- Ela não consegue mais arremessar sob o efeito da nuvem do Noob.
+- A Jade controlada pela CPU agora usa os próprios golpes: bumerangue, Shadow Kick e escudo.
+- Removido o "Kiss of Death", que é da Kitana.
+- Corrigida a cor do bumerangue na seleção de personagens, que às vezes não ficava roxo.
+
+**NOOB SAIBOT**
+
+- Removidos os golpes e Fatalities copiados do Sub-Zero: gelo, gelo no chão, slide e bomba de gelo.
+- O Noob controlado pela CPU não usa mais a lança do Scorpion. Agora ele solta a própria nuvem.
+- Corrigidas as cores do retrato dele na seleção de personagens.
+
+**SMOKE**
+
+- Removido o Fatality "Toasty", que é do Scorpion.
+- A tesoura agora aparece na Move List.
+
+**CENÁRIOS**
+
+- Dead Pool: as correntes dos corpos agora vão até o topo da tela durante os pulos.
+- Goro's Lair: música sem a primeira nota cortada, sem engasgos e com o volume igual ao dos outros cenários.
+- The Portal: corrigidas as cores do cenário na pausa do treino.
+- The Armory: corrigido o suporte de armas na cena da intro.
+- Pit II: o fundo não trava mais na troca dos personagens na tela do elenco.
+
+**SHAO KAHN, INTRO E FINAIS**
+
+- O elogio do Shao Kahn não é mais cortado pelo som do Shadow Kick da Jade.
+- O último golpe no Shao Kahn agora sempre toca o som de reação correto.
+- Depois do "no, no, no", o final começa mais rápido.
+- A música da apresentação do elenco não para mais entre os lutadores.
+- Na intro secreta, a última fala do Shao Kahn agora toca inteira.
+
+**SONS DO LIU KANG E DO JOHNNY CAGE**
+
+- O Liu Kang agora tem a voz correta quando leva rasteira.
+- O Liu Kang agora tem o grito correto quando leva o Nutcracker do Johnny Cage.
+- O grito do Nutcracker agora também toca quando o golpe vence o round.
+
+**TREINO E MOVE LIST**
+
+- Move List do Smoke e do Noob Saibot atualizada.
+- Corrigidas as barras de energia vazias que apareciam no round seguinte com o HUD escondido.
 
 ## Novidades da v2.05
 - Endurance 2x2 com dois jogadores: o parceiro do Player 2 não aparece mais todo preto na intro do round 1.
