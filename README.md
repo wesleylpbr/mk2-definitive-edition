@@ -2,9 +2,9 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.10**
+Versão atual / current version: **v2.11**
 
-[Novidades da v2.10](#novidades-da-v210) | [What's new in v2.10](#whats-new-in-v210) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
+[Novidades da v2.11](#novidades-da-v211) | [What's new in v2.11](#whats-new-in-v211) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
 ## Português
 
@@ -35,7 +35,7 @@ Raiden está com o nome certo, Johnny Cage com as cores certas, e as sequências
 
 Lista completa em [CHANGELOG.md](CHANGELOG.md).
 
-### Novidades da v2.10
+### Novidades da v2.11
 
 Tudo o que mudou desde a v2.05:
 
@@ -71,6 +71,16 @@ Tudo o que mudou desde a v2.05:
 
 - Removido o Fatality "Toasty", que é do Scorpion.
 - A tesoura agora aparece na Move List.
+
+**GOLPES DA CPU**
+
+- O Sub-Zero, o Reptile e o Jax controlados pela CPU agora usam o gelo, o cuspe e a onda no ar.
+- O Kung Lao controlado pela CPU agora usa o torpedo.
+- O Baraka controlado pela CPU agora usa o giro das lâminas. Quanto maior a dificuldade, mais ele usa. Na mais baixa, não usa.
+
+**REPTILE**
+
+- Corrigido o ácido do cuspe normal, que podia sair errado depois de um cuspe no ar interrompido.
 
 **CENÁRIOS**
 
@@ -128,7 +138,7 @@ Raiden's name is spelled correctly, Johnny Cage has the right colors, and there 
 
 Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 
-### What's new in v2.10
+### What's new in v2.11
 
 Everything that changed since v2.05:
 
@@ -165,6 +175,16 @@ Everything that changed since v2.05:
 - Removed the "Toasty" Fatality, which belongs to Scorpion.
 - His Scissor Takedown is now in the Move List.
 
+**CPU MOVES**
+
+- CPU-controlled Sub-Zero, Reptile and Jax now use their air freeze, air spit and air energy wave.
+- CPU-controlled Kung Lao now uses his torpedo.
+- CPU-controlled Baraka now uses his blade spin. The higher the difficulty, the more he uses it. On the lowest, he never does.
+
+**REPTILE**
+
+- Fixed the acid from his regular spit, which could come out wrong after an interrupted air spit.
+
 **STAGES**
 
 - Dead Pool: the chains holding the bodies now reach the top of the screen during jumps.
@@ -195,21 +215,21 @@ Everything that changed since v2.05:
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.10.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.11.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.10.bps`.
+2. Download `MK2_Definitive_Edition_v2.11.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.10 |
+| | Original | v2.11 |
 |---|---|---|
-| CRC32 | `70BB5513` | `4D4F2257` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `9b37cec6c686771b91abb15318a803e777c44feb` |
+| CRC32 | `70BB5513` | `3324C62A` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `0e89102d72eb23787986d3dabb0c19ffe0d1133c` |
 
 ## Compatibilidade / Compatibility
 

@@ -1,8 +1,8 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.10, CRC32 `4D4F2257`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.11, CRC32 `3324C62A`.
 
-## Novidades da v2.10
+## Novidades da v2.11
 
 **MODO 2x2**
 
@@ -36,6 +36,16 @@ Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.10, CRC32 `4D4
 
 - Removido o Fatality "Toasty", que é do Scorpion.
 - A tesoura agora aparece na Move List.
+
+**GOLPES DA CPU**
+
+- O Sub-Zero, o Reptile e o Jax controlados pela CPU agora usam o gelo, o cuspe e a onda no ar.
+- O Kung Lao controlado pela CPU agora usa o torpedo.
+- O Baraka controlado pela CPU agora usa o giro das lâminas. Quanto maior a dificuldade, mais ele usa. Na mais baixa, não usa.
+
+**REPTILE**
+
+- Corrigido o ácido do cuspe normal, que podia sair errado depois de um cuspe no ar interrompido.
 
 **CENÁRIOS**
 
