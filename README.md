@@ -2,9 +2,9 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.11**
+Versão atual / current version: **v2.13**
 
-[Novidades da v2.11](#novidades-da-v211) | [What's new in v2.11](#whats-new-in-v211) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
+[Novidades da v2.13](#novidades-da-v213) | [What's new in v2.13](#whats-new-in-v213) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
 ## Português
 
@@ -35,9 +35,20 @@ Raiden está com o nome certo, Johnny Cage com as cores certas, e as sequências
 
 Lista completa em [CHANGELOG.md](CHANGELOG.md).
 
-### Novidades da v2.11
+### Novidades da v2.13
 
 Tudo o que mudou desde a v2.05:
+
+**FATALITY**
+
+- O letreiro FATALITY agora é animado como no arcade: as letras se formam em sangue, e as gotas caem com som.
+- A tela só escurece depois que a última gota cai.
+
+**SELEÇÃO DE PERSONAGENS**
+
+- 2x2: os brilhos do Baraka e do Kung Lao e os raios do Raiden não riscam mais o retrato do parceiro.
+- 2x2: o "Yeah" do Jax e o beijo do Johnny Cage agora tocam na hora da pose.
+- O locutor agora diz cada nome inteiro e uma vez só, sem ser cortado pela voz da pose.
 
 **MODO 2x2**
 
@@ -138,9 +149,20 @@ Raiden's name is spelled correctly, Johnny Cage has the right colors, and there 
 
 Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 
-### What's new in v2.11
+### What's new in v2.13
 
 Everything that changed since v2.05:
+
+**FATALITY**
+
+- The FATALITY text is now animated like in the arcade: the letters form in blood, and the drops fall with sound.
+- The screen now fades out only after the last drop lands.
+
+**CHARACTER SELECT**
+
+- 2x2: Baraka's and Kung Lao's glints and Raiden's lightning no longer draw lines over the partner's portrait.
+- 2x2: Jax's "Yeah" and Johnny Cage's kiss now play in time with the pose.
+- The announcer now says each name in full and only once, without being cut off by the pose voice.
 
 **2x2 MODE**
 
@@ -215,21 +237,21 @@ Everything that changed since v2.05:
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.11.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.13.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.11.bps`.
+2. Download `MK2_Definitive_Edition_v2.13.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.11 |
+| | Original | v2.13 |
 |---|---|---|
-| CRC32 | `70BB5513` | `3324C62A` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `0e89102d72eb23787986d3dabb0c19ffe0d1133c` |
+| CRC32 | `70BB5513` | `08CBECD8` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `9cc34c3f288022e6355c00e4726a7816845d84c7` |
 
 ## Compatibilidade / Compatibility
 

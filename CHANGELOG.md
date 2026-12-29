@@ -1,8 +1,19 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.11, CRC32 `3324C62A`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.13, CRC32 `08CBECD8`.
 
-## Novidades da v2.11
+## Novidades da v2.13
+
+**FATALITY**
+
+- O letreiro FATALITY agora é animado como no arcade: as letras se formam em sangue, e as gotas caem com som.
+- A tela só escurece depois que a última gota cai.
+
+**SELEÇÃO DE PERSONAGENS**
+
+- 2x2: os brilhos do Baraka e do Kung Lao e os raios do Raiden não riscam mais o retrato do parceiro.
+- 2x2: o "Yeah" do Jax e o beijo do Johnny Cage agora tocam na hora da pose.
+- O locutor agora diz cada nome inteiro e uma vez só, sem ser cortado pela voz da pose.
 
 **MODO 2x2**
 
