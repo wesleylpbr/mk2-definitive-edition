@@ -1,21 +1,55 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.13, CRC32 `08CBECD8`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.14, CRC32 `BA52E648`.
 
-## Novidades da v2.13
+## Novidades por versão
 
-**FATALITY**
+O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já inclui tudo.
+
+### v2.14 (30/12/2026)
+
+**Noob Saibot**
+
+- A CPU agora defende o teleporte, a nuvem e a sombra do Noob, e contra-ataca. Quanto maior a dificuldade, mais ela defende o teleporte e mais contra-ataca. Antes, ela não defendia o teleporte nenhuma vez.
+- O teleporte repetido não agarra mais quem está caído no chão depois de um arremesso.
+- Nova pose de vitória, com os movimentos do teleporte, e roupa com mais tons e textura.
+
+**Personagens secretos**
+
+- Smoke e Jade voltaram a aparecer na aparição surpresa antes do round. Só o fogo e a mensagem estavam aparecendo.
+- O Noob Saibot agora também aparece, com a frase "COUNT TO FIFTY".
+- A Jade ganhou uma pose nova nessa cena, e o jogo não dá mais uma travadinha quando a mensagem surge.
+- O relógio agora mostra 99 durante a mensagem. Antes, um dos números sumia.
+
+**Tela de luta**
+
+- As medalhas de vitória não ficam mais corrompidas com textos grandes, como BABALITY, KIDD THUNDER, BUY A DOLL e GET READY.
+
+**Cenários**
+
+- Mountain's Top (Endurance surpresa): corrigidas as falhas na música que ainda aconteciam em algumas lutas.
+
+### v2.13 (28/12/2026)
 
 - O letreiro FATALITY agora é animado como no arcade: as letras se formam em sangue, e as gotas caem com som.
 - A tela só escurece depois que a última gota cai.
 
-**SELEÇÃO DE PERSONAGENS**
+### v2.12 (28/12/2026)
 
-- 2x2: os brilhos do Baraka e do Kung Lao e os raios do Raiden não riscam mais o retrato do parceiro.
-- 2x2: o "Yeah" do Jax e o beijo do Johnny Cage agora tocam na hora da pose.
+- Seleção 2x2: os brilhos do Baraka e do Kung Lao e os raios do Raiden não riscam mais o retrato do parceiro.
+- Seleção 2x2: o "Yeah" do Jax e o beijo do Johnny Cage agora tocam na hora da pose.
 - O locutor agora diz cada nome inteiro e uma vez só, sem ser cortado pela voz da pose.
 
-**MODO 2x2**
+### v2.11 (28/12/2026)
+
+- O Sub-Zero, o Reptile e o Jax controlados pela CPU agora usam o gelo, o cuspe e a onda no ar.
+- O Kung Lao controlado pela CPU agora usa o torpedo.
+- O Baraka controlado pela CPU agora usa o giro das lâminas. Quanto maior a dificuldade, mais ele usa. Na mais baixa, não usa.
+- Corrigido o ácido do cuspe normal do Reptile, que podia sair errado depois de um cuspe no ar interrompido.
+
+### v2.10 (28/12/2026)
+
+**Modo 2x2**
 
 - A torre 2x2 agora tem uma luta Endurance: a sua dupla enfrenta 4 lutadores.
 - Novo Dark Raiden: quando o Raiden é parceiro do Shang Tsung na torre 2x2, ele usa roupa vermelha e solta raios vermelhos.
@@ -27,66 +61,62 @@ Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.13, CRC32 `08C
 - O teleporte do Noob Saibot agora conta como golpe e derruba o oponente.
 - As tesouras do Smoke e do Scorpion agora também encerram a luta.
 - Os arremessos agora também encerram a luta.
-- A voz "Finish Him / Finish Her" agora toca inteira antes da música.
 
-**JADE**
+**Jade**
 
 - O bumerangue agora também acerta na volta e joga o oponente na direção dela.
 - Ela não consegue mais arremessar sob o efeito da nuvem do Noob.
-- A Jade controlada pela CPU agora usa os próprios golpes: bumerangue, Shadow Kick e escudo.
-- Removido o "Kiss of Death", que é da Kitana.
-- Corrigida a cor do bumerangue na seleção de personagens, que às vezes não ficava roxo.
 
-**NOOB SAIBOT**
-
-- Removidos os golpes e Fatalities copiados do Sub-Zero: gelo, gelo no chão, slide e bomba de gelo.
-- O Noob controlado pela CPU não usa mais a lança do Scorpion. Agora ele solta a própria nuvem.
-- Corrigidas as cores do retrato dele na seleção de personagens.
-
-**SMOKE**
-
-- Removido o Fatality "Toasty", que é do Scorpion.
-- A tesoura agora aparece na Move List.
-
-**GOLPES DA CPU**
-
-- O Sub-Zero, o Reptile e o Jax controlados pela CPU agora usam o gelo, o cuspe e a onda no ar.
-- O Kung Lao controlado pela CPU agora usa o torpedo.
-- O Baraka controlado pela CPU agora usa o giro das lâminas. Quanto maior a dificuldade, mais ele usa. Na mais baixa, não usa.
-
-**REPTILE**
-
-- Corrigido o ácido do cuspe normal, que podia sair errado depois de um cuspe no ar interrompido.
-
-**CENÁRIOS**
+**Cenários**
 
 - Dead Pool: as correntes dos corpos agora vão até o topo da tela durante os pulos.
 - Goro's Lair: música sem a primeira nota cortada, sem engasgos e com o volume igual ao dos outros cenários.
-- The Portal: corrigidas as cores do cenário na pausa do treino.
 - The Armory: corrigido o suporte de armas na cena da intro.
 - Pit II: o fundo não trava mais na troca dos personagens na tela do elenco.
 
-**SHAO KAHN, INTRO E FINAIS**
+**Shao Kahn e finais**
 
 - O elogio do Shao Kahn não é mais cortado pelo som do Shadow Kick da Jade.
 - O último golpe no Shao Kahn agora sempre toca o som de reação correto.
 - Depois do "no, no, no", o final começa mais rápido.
 - A música da apresentação do elenco não para mais entre os lutadores.
-- Na intro secreta, a última fala do Shao Kahn agora toca inteira.
 
-**SONS DO LIU KANG E DO JOHNNY CAGE**
+### v2.09 (27/12/2026)
+
+- A Jade controlada pela CPU agora usa os próprios golpes (bumerangue, Shadow Kick e escudo) e não usa mais os da Kitana.
+
+### v2.08 (27/12/2026)
+
+**Personagens secretos sem golpes copiados**
+
+- Jade: removido o "Kiss of Death", que é da Kitana.
+- Noob Saibot: removidos os golpes e Fatalities copiados do Sub-Zero (gelo, gelo no chão, slide e bomba de gelo).
+- Noob Saibot controlado pela CPU: não usa mais a lança do Scorpion. Agora ele solta a própria nuvem.
+- Smoke: removido o Fatality "Toasty", que é do Scorpion.
+- Move List do Smoke e do Noob Saibot atualizada. A tesoura do Smoke agora aparece nela.
+
+**Correções**
 
 - O Liu Kang agora tem a voz correta quando leva rasteira.
+- Seleção de personagens: corrigidas a cor do bumerangue da Jade, que às vezes não ficava roxo, e as cores do retrato do Noob Saibot.
+- Na intro secreta, a última fala do Shao Kahn agora toca inteira.
+- The Portal: corrigidas as cores do cenário na pausa do treino.
+- Treino: corrigidas as barras de energia vazias que apareciam no round seguinte com o HUD escondido.
+
+### v2.07 (26/12/2026)
+
+- A voz "Finish Him / Finish Her" agora toca inteira antes da música.
+
+### v2.06 (26/12/2026)
+
 - O Liu Kang agora tem o grito correto quando leva o Nutcracker do Johnny Cage.
 - O grito do Nutcracker agora também toca quando o golpe vence o round.
 
-**TREINO E MOVE LIST**
+### v2.05 (24/12/2026)
 
-- Move List do Smoke e do Noob Saibot atualizada.
-- Corrigidas as barras de energia vazias que apareciam no round seguinte com o HUD escondido.
-
-## Novidades da v2.05
 - Endurance 2x2 com dois jogadores: o parceiro do Player 2 não aparece mais todo preto na intro do round 1.
+
+# O que o hack já trazia até a v2.04
 
 ## Correções e desempenho
 - Rayden foi corrigido para Raiden.
