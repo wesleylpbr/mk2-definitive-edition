@@ -1,10 +1,23 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.15, CRC32 `50A277B2`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.16, CRC32 `852EB3DF`.
 
 ## Novidades por versão
 
 O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já inclui tudo.
+
+### v2.16 (31/12/2026)
+
+**Baraka**
+
+- O giro das lâminas agora tem som: o das lâminas girando e um acerto metálico quando atinge o oponente. Antes, só se ouvia a voz de quem levava o golpe.
+
+**Kombat Tomb**
+
+- O grito de quem cai nos espinhos no Fatality do cenário agora toca inteiro, tanto o masculino quanto o feminino. Antes, era cortado logo no começo.
+- Nesse Fatality, o Johnny Cage e o Jax não falam mais na pose de vitória, para não atrapalhar o grito.
+
+**Atenção:** ligue o jogo do zero. Com um save state de uma versão anterior, o som do acerto do giro não toca direito.
 
 ### v2.15 (31/12/2026)
 

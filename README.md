@@ -2,7 +2,7 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.15**
+Versão atual / current version: **v2.16**
 
 [Novidades por versão](#novidades-por-versão) | [What's new by version](#whats-new-by-version) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
@@ -67,6 +67,19 @@ Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 ## Novidades por versão
 
 O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já inclui tudo.
+
+### v2.16 (31/12/2026)
+
+**Baraka**
+
+- O giro das lâminas agora tem som: o das lâminas girando e um acerto metálico quando atinge o oponente. Antes, só se ouvia a voz de quem levava o golpe.
+
+**Kombat Tomb**
+
+- O grito de quem cai nos espinhos no Fatality do cenário agora toca inteiro, tanto o masculino quanto o feminino. Antes, era cortado logo no começo.
+- Nesse Fatality, o Johnny Cage e o Jax não falam mais na pose de vitória, para não atrapalhar o grito.
+
+**Atenção:** ligue o jogo do zero. Com um save state de uma versão anterior, o som do acerto do giro não toca direito.
 
 ### v2.15 (31/12/2026)
 
@@ -199,6 +212,19 @@ O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já 
 
 What changed in each version, newest first. The current patch already includes everything.
 
+### v2.16 (Dec 31, 2026)
+
+**Baraka**
+
+- His blade spin now has sound: the blades spinning, plus a metallic hit when it connects. Before, you could only hear the voice of the fighter being hit.
+
+**Kombat Tomb**
+
+- The scream of a fighter falling onto the spikes in the stage Fatality now plays in full, for both male and female fighters. Before, it was cut off right at the start.
+- In this Fatality, Johnny Cage and Jax no longer speak during their victory pose, so they don't interrupt the scream.
+
+**Note:** start the game from power-on. With a save state from an earlier version, the sound of the spin's hit won't play correctly.
+
 ### v2.15 (Dec 31, 2026)
 
 **Shang Tsung**
@@ -329,21 +355,21 @@ What changed in each version, newest first. The current patch already includes e
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.15.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.16.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.15.bps`.
+2. Download `MK2_Definitive_Edition_v2.16.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.15 |
+| | Original | v2.16 |
 |---|---|---|
-| CRC32 | `70BB5513` | `50A277B2` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `9f7304bb70855655f6b12bc054f833bdd442ef99` |
+| CRC32 | `70BB5513` | `852EB3DF` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `c720c70a1d16e0e98b58f50b666581c554e74576` |
 
 ## Compatibilidade / Compatibility
 
