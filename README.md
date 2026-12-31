@@ -2,7 +2,7 @@
 
 **Aqui há apenas o patch. Nenhuma ROM é distribuída: use a sua.** / ***Patch only, no ROM included.***
 
-Versão atual / current version: **v2.14**
+Versão atual / current version: **v2.15**
 
 [Novidades por versão](#novidades-por-versão) | [What's new by version](#whats-new-by-version) | [Português](#português) | [English](#english) | [Como aplicar](#como-aplicar) | [How to apply](#how-to-apply)
 
@@ -67,6 +67,23 @@ Full list of changes (in Portuguese): [CHANGELOG.md](CHANGELOG.md).
 ## Novidades por versão
 
 O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já inclui tudo.
+
+### v2.15 (31/12/2026)
+
+**Shang Tsung**
+
+- O Shang Tsung agora também se transforma na Jade, no Smoke e no Noob Saibot, com SECRET CHARACTERS ligado no menu Secret Options.
+  - Jade: trás, frente, baixo + chute baixo
+  - Smoke: frente, frente, trás + soco baixo
+  - Noob Saibot: frente, frente, baixo + chute alto
+- O Shang Tsung controlado pela CPU também pode virar qualquer um dos três.
+- Os comandos novos aparecem na Move List dele quando a opção está ligada.
+- Transformado em Smoke, ele não consegue fazer Friendship nem Babality.
+
+**Seleção de personagens**
+
+- Jade, Smoke e Noob Saibot agora têm o próprio lugar na tela, com 15 retratos. Não é mais preciso apertar Select para trocar de personagem.
+- Com SECRET CHARACTERS desligado, os três ficam em cinza e não podem ser escolhidos.
 
 ### v2.14 (30/12/2026)
 
@@ -182,6 +199,23 @@ O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já 
 
 What changed in each version, newest first. The current patch already includes everything.
 
+### v2.15 (Dec 31, 2026)
+
+**Shang Tsung**
+
+- Shang Tsung can now also morph into Jade, Smoke and Noob Saibot, with SECRET CHARACTERS turned on in the Secret Options menu.
+  - Jade: back, forward, down + low kick
+  - Smoke: forward, forward, back + low punch
+  - Noob Saibot: forward, forward, down + high kick
+- CPU-controlled Shang Tsung can morph into any of the three as well.
+- The new commands show up in his Move List when the option is on.
+- While morphed into Smoke, he can't perform a Friendship or Babality.
+
+**Character select**
+
+- Jade, Smoke and Noob Saibot now have their own spots on the screen, for a total of 15 portraits. You no longer need to press Select to switch characters.
+- With SECRET CHARACTERS turned off, all three are grayed out and can't be picked.
+
 ### v2.14 (Dec 30, 2026)
 
 **Noob Saibot**
@@ -295,21 +329,21 @@ What changed in each version, newest first. The current patch already includes e
 ## Como aplicar
 
 1. Tenha a ROM **Mortal Kombat II (USA) (Rev 1)**, sem header, 3.145.728 bytes.
-2. Baixe `MK2_Definitive_Edition_v2.14.bps`.
+2. Baixe `MK2_Definitive_Edition_v2.15.bps`.
 3. Aplique com o [Floating IPS (Flips)](https://github.com/Alcaro/Flips) ou o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Abra o arquivo `.sfc` gerado no emulador.
 
 ## How to apply
 
 1. Get your own headerless **Mortal Kombat II (USA) (Rev 1)** ROM, 3,145,728 bytes.
-2. Download `MK2_Definitive_Edition_v2.14.bps`.
+2. Download `MK2_Definitive_Edition_v2.15.bps`.
 3. Apply it with [Floating IPS (Flips)](https://github.com/Alcaro/Flips) or [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).
 4. Open the resulting `.sfc` in your emulator.
 
-| | Original | v2.14 |
+| | Original | v2.15 |
 |---|---|---|
-| CRC32 | `70BB5513` | `BA52E648` |
-| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `772e50ef73b25497e7c17477bea9ee7db02b6062` |
+| CRC32 | `70BB5513` | `50A277B2` |
+| SHA-1 | `f6aa5291759e982ea249c4b76f729ca2f4ab1cf4` | `9f7304bb70855655f6b12bc054f833bdd442ef99` |
 
 ## Compatibilidade / Compatibility
 

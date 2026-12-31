@@ -1,10 +1,27 @@
 # Mortal Kombat II: Definitive Edition - lista geral das mudanças
 
-Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.14, CRC32 `BA52E648`.
+Base: Mortal Kombat II (USA) (Rev 1) para SNES. Versão atual: v2.15, CRC32 `50A277B2`.
 
 ## Novidades por versão
 
 O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já inclui tudo.
+
+### v2.15 (31/12/2026)
+
+**Shang Tsung**
+
+- O Shang Tsung agora também se transforma na Jade, no Smoke e no Noob Saibot, com SECRET CHARACTERS ligado no menu Secret Options.
+  - Jade: trás, frente, baixo + chute baixo
+  - Smoke: frente, frente, trás + soco baixo
+  - Noob Saibot: frente, frente, baixo + chute alto
+- O Shang Tsung controlado pela CPU também pode virar qualquer um dos três.
+- Os comandos novos aparecem na Move List dele quando a opção está ligada.
+- Transformado em Smoke, ele não consegue fazer Friendship nem Babality.
+
+**Seleção de personagens**
+
+- Jade, Smoke e Noob Saibot agora têm o próprio lugar na tela, com 15 retratos. Não é mais preciso apertar Select para trocar de personagem.
+- Com SECRET CHARACTERS desligado, os três ficam em cinza e não podem ser escolhidos.
 
 ### v2.14 (30/12/2026)
 
@@ -147,7 +164,7 @@ O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já 
 ## Lutadores do elenco original
 - Golpes cortados do arcade voltaram: cuspe do Reptile no ar, onda do Jax no ar, giro do Baraka e torpedo do Kung Lao.
 - Animações perdidas do arcade foram restauradas.
-- **Shang Tsung:** ri na vitória.
+- **Shang Tsung:** ri na vitória e pode se transformar em Jade, Smoke e Noob Saibot.
 - **Liu Kang:**
   - Todas as vozes do arcade: pulo, ataques, voadora, uppercut, cambalhota, transformação, bola de fogo, chutes e vitória.
   - Fatality 2 emenda com os Fatalities de cenário (Kombat Tomb, Dead Pool e Pit II).
@@ -196,7 +213,7 @@ O que mudou em cada versão, da mais nova para a mais antiga. O patch atual já 
 
 ## Modos e opções
 - Pausa com Start.
-- **Secret Options:** abre com a risada do Kahn e traz FATALITY TIME, DAMAGE LEVEL, FREE PLAY, SECRET WARRIORS, ARENA SELECT e ONE BUTTON FATALITY.
+- **Secret Options:** abre com a risada do Kahn e traz FATALITY TIME, DAMAGE LEVEL, FREE PLAY, FIGHT SECRET WARRIORS, SECRET CHARACTERS, ARENA SELECT e ONE BUTTON FATALITIES.
 - Com 2 players dá para escolher o cenário, incluindo o Goro's Lair.
 - A torre do 1P começa corretamente na The Dead Pool.
 - **Modo Treino (PRACTICE):**
